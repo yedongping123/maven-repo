@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.myupport.myreposdk",
+    "module": "myreposdk-lib",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "myreposdk-lib-1.0.0.aar",
+          "url": "myreposdk-lib-1.0.0.aar",
+          "size": 1728,
+          "sha512": "73f84ea6af0ee0d2daf51ab07b316c97e3852f60fdab8cda422a2b311eb64bcd2b8761d9b03a7e15e41086a6a984e22edefb3ef87923f89c75d3cd0b362de27f",
+          "sha256": "99778ca1e7cfb035835e8c8586ea033e1a934ab369dbd6a91455a85bd94cdd7e",
+          "sha1": "544637a637a00444295c1ea0cad50ce819141456",
+          "md5": "2827d6d746cdd373d44e5ff6eb5f9ae0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "myreposdk-lib-1.0.0.aar",
+          "url": "myreposdk-lib-1.0.0.aar",
+          "size": 1728,
+          "sha512": "73f84ea6af0ee0d2daf51ab07b316c97e3852f60fdab8cda422a2b311eb64bcd2b8761d9b03a7e15e41086a6a984e22edefb3ef87923f89c75d3cd0b362de27f",
+          "sha256": "99778ca1e7cfb035835e8c8586ea033e1a934ab369dbd6a91455a85bd94cdd7e",
+          "sha1": "544637a637a00444295c1ea0cad50ce819141456",
+          "md5": "2827d6d746cdd373d44e5ff6eb5f9ae0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "myreposdk-lib-1.0.0-sources.jar",
+          "url": "myreposdk-lib-1.0.0-sources.jar",
+          "size": 1528,
+          "sha512": "92d6c21d9cf2d469be6be777f68aa2d3b8180a588688f35e3d7d3225ee000dab0ec4049c94ff863f4dc25d4e835fba35b7a00298d90b06dc59eda362e956ebe0",
+          "sha256": "e2fd5f157b0c09e7adbc4b9fb4eddafabf044428c774aaeda4e58f6202e5fb35",
+          "sha1": "1ef7afc9383208ff2e339b8ca0c079e7e86bbd15",
+          "md5": "2518e70b7b97f8ba93b5ee9da8f2eab0"
+        }
+      ]
+    }
+  ]
+}

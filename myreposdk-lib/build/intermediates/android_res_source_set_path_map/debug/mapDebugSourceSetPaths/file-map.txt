@@ -1,0 +1,8 @@
+com.myupport.myreposdk.lib.myreposdk-lib-pngs-0 D:\daima\myreposdk\myreposdk-lib\build\generated\res\pngs\debug
+com.myupport.myreposdk.lib.myreposdk-lib-updated_navigation_xml-1 D:\daima\myreposdk\myreposdk-lib\build\generated\updated_navigation_xml\debug
+com.myupport.myreposdk.lib.myreposdk-lib-mergeDebugResources-2 D:\daima\myreposdk\myreposdk-lib\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.myupport.myreposdk.lib.myreposdk-lib-mergeDebugResources-3 D:\daima\myreposdk\myreposdk-lib\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.myupport.myreposdk.lib.myreposdk-lib-debug-4 D:\daima\myreposdk\myreposdk-lib\build\intermediates\merged_res\debug\mergeDebugResources
+com.myupport.myreposdk.lib.myreposdk-lib-debug-5 D:\daima\myreposdk\myreposdk-lib\build\intermediates\packaged_res\debug\packageDebugResources
+com.myupport.myreposdk.lib.myreposdk-lib-debug-6 D:\daima\myreposdk\myreposdk-lib\src\debug\res
+com.myupport.myreposdk.lib.myreposdk-lib-main-7 D:\daima\myreposdk\myreposdk-lib\src\main\res
